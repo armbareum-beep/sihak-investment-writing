@@ -1,0 +1,31 @@
+{
+  "interface": {
+    "capabilities": [],
+    "category": "Creativity",
+    "developerName": "이바름",
+    "displayName": "시학 글쓰기 코치",
+    "defaultPrompt": [
+      "이 역사 소재를 시학 기준으로 플롯과 타래 원고로 만들어줘.",
+      "이 원고의 인과관계와 결말을 A/B/C 기준으로 고쳐줘.",
+      "이 글은 첫 장 후킹만 시학 지침대로 다듬어줘."
+    ],
+    "longDescription": "프로젝트 원본 소스 5개와 통합 집필 지침에 따라 사실에 기반한 투자·경제·역사·인물 이야기를 기획하고, 9단계 플롯, 첫 장 후킹, 결말의 인과, A/B/C 장별 편집을 일관되게 수행한다. 부분 수정 요청에는 필요한 범위만 작업한다.",
+    "shortDescription": "투자·역사 이야기의 플롯과 편집"
+  },
+  "name": "sihak-investment-writing",
+  "version": "1.0.16",
+  "description": "아리스토텔레스 『시학』을 응용한 사실 기반 투자·경제·역사·인물 서사 플롯 설계와 후킹, 결말, A/B/C 편집. 프로젝트 지침과 원본 참고 소스 5개를 함께 제공한다.",
+  "author": {
+    "name": "이바름"
+  },
+  "keywords": [
+    "시학",
+    "투자 글쓰기",
+    "플롯",
+    "역사 글쓰기",
+    "후킹",
+    "ABC 편집",
+    "Threads"
+  ],
+  "skills": "./skills"
+}
