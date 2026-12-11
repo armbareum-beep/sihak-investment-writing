@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "sihak-investment-writing",
-  "version": "1.0.17",
-  "description": "아리스토텔레스 『시학』을 응용한 사실 기반 투자·경제·역사·인물 서사 플롯 설계와 후킹, 결말, A/B/C 편집. 프로젝트 지침과 원본 참고 소스 5개를 함께 제공한다.",
+  "version": "1.0.18",
+  "description": "아리스토텔레스 『시학』을 응용한 사실 기반 투자·경제·역사·인물 서사 플롯 설계와 후킹, 결말, A/B/C 편집. 프로젝트 지침과 원본 참고 소스 5개를 함께 제공한다. 초사고 외적 글쓰기와 rational.cap 문체 변환을 묶은 통합 글쓰기 스킬(writing)을 함께 제공한다.",
   "author": {
     "name": "이바름"
   },
