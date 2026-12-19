@@ -28,13 +28,14 @@ GitHub의 **Code → Download ZIP**에서 파일을 받아 압축을 풉니다. 
 
 ## 통합 글쓰기 스킬 (writing)
 
-[skills/writing](skills/writing)은 시학·초사고·내 문체 세 가지를 하나로 묶은 입구입니다. 요청을 보고 필요한 모드만 읽습니다.
+[skills/writing](skills/writing)은 시학·초사고·캐털리스트·내 문체 네 가지를 하나로 묶은 입구입니다. 요청을 보고 필요한 모드만 읽습니다.
 
 - 시학: 소재·9단계 플롯·A/B/C 편집·결말 ([sihak-writing](skills/sihak-writing))
 - 초사고: 독자 욕구·예상 반론·첫 장 후킹 도구·SEDA 퇴고 ([modes/chosago.md](skills/writing/modes/chosago.md))
+- 캐털리스트: 리액턴스·다섯 장벽·역장 분석으로 독자가 스스로 판단하게 돕기 ([modes/catalyst.md](skills/writing/modes/catalyst.md))
 - 내 문체: rational.cap 어휘·호흡으로 문체 변환 ([modes/voice.md](skills/writing/modes/voice.md))
 
-새 타래는 시학 9단계를 뼈대로, 3·5·6단계에 초사고를, 8단계에 내 문체를 끼워 씁니다.
+새 타래는 시학 9단계를 뼈대로, 3·5·6단계에 초사고를, 3·7단계에 캐털리스트를, 8단계에 내 문체를 끼워 씁니다.
 
 ## 구성
 
